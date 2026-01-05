@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emerging Learning – Making Mathematics Easy</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f4f6fb;
+  text-align:center;
+}
+header{
+  background:#fff;
+  padding:15px;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+header img{ width:70px; }
+section{ padding:20px; }
+button{
+  padding:12px 18px;
+  margin:8px;
+  border:none;
+  border-radius:8px;
+  background:#2b6cff;
+  color:#fff;
+  font-size:15px;
+  cursor:pointer;
+}
+button.term{ background:#00a86b; }
+button.back{ background:#555; }
+.card{
+  background:#fff;
+  padding:15px;
+  margin:12px auto;
+  max-width:700px;
+  border-radius:10px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  text-align:left;
+}
+.hidden{ display:none; }
+footer{
+  background:#222;
+  color:#fff;
+  padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <!-- Replace logo.png with your logo -->
+  <img src="logo.png" alt="Emerging Learning Logo">
+  <h2>Emerging Learning</h2>
+  <p>Making Mathematics Easy</p>
+</header>
+
+<!-- HOME -->
+<section id="home">
+  <div class="card">
+    <h3>About the Author</h3>
+    <p>
+      My name is <b>Olugbemi David Tolulope</b>.
+      I am an undergraduate, growing and emerging to greater heights.
+      I believe mathematics should be simple, practical, and enjoyable for every child.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Our Aim</h3>
+    <p>
+      To make people learn and grow, and to inspire pupils academically.
+      We help children from Primary One to Primary Six understand mathematics easily.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>How We Learn</h3>
+    <p>
+      Learning is done weekly according to the approved scheme of work.
+      Lessons move step by step from simple to complex topics.
+      After each lesson, pupils are evaluated to measure understanding.
+    </p>
+    <p>
+      Occasionally, video lessons and live teaching sessions will be introduced
+      to make learning more interactive.
+    </p>
+  </div>
+
+  <h3>Select a Class</h3>
+  <button onclick="openSection('p1')">Primary One</button>
+  <button onclick="openSection('p2')">Primary Two</button>
+  <button onclick="openSection('p3')">Primary Three</button>
+  <button onclick="openSection('p4')">Primary Four</button>
+  <button onclick="openSection('p5')">Primary Five</button>
+  <button onclick="openSection('p6')">Primary Six</button>
+</section>
+
+<!-- PRIMARY ONE -->
+<section id="p1" class="hidden">
+  <h3>Primary One</h3>
+  <button class="term" onclick="openSection('p1_ft')">First Term</button>
+  <button class="term" onclick="openSection('p1_st')">Second Term</button>
+  <button class="term" onclick="openSection('p1_tt')">Third Term</button><br>
+  <button class="back" onclick="goHome()">⬅ Back Home</button>
+</section>
+
+<!-- PRIMARY TWO TO SIX (READY) -->
+<section id="p2" class="hidden"><h3>Primary Two</h3><p>Scheme of work coming soon</p><button class="back" onclick="goHome()">⬅ Back Home</button></section>
+<section id="p3" class="hidden"><h3>Primary Three</h3><p>Scheme of work coming soon</p><button class="back" onclick="goHome()">⬅ Back Home</button></section>
+<section id="p4" class="hidden"><h3>Primary Four</h3><p>Scheme of work coming soon</p><button class="back" onclick="goHome()">⬅ Back Home</button></section>
+<section id="p5" class="hidden"><h3>Primary Five</h3><p>Scheme of work coming soon</p><button class="back" onclick="goHome()">⬅ Back Home</button></section>
+<section id="p6" class="hidden"><h3>Primary Six</h3><p>Scheme of work coming soon</p><button class="back" onclick="goHome()">⬅ Back Home</button></section>
+
+<!-- PRIMARY ONE FIRST TERM -->
+<section id="p1_ft" class="hidden">
+<h3>Primary One – First Term</h3>
+<div class="card">Week 1 – Whole Numbers 1–5</div>
+<div class="card">Week 2 – Whole Numbers 1–5 II</div>
+<div class="card">Week 3 – Whole Number 0</div>
+<div class="card">Week 4 – Whole Numbers 6–9</div>
+<div class="card">Week 5 – Whole Numbers 6–9 II</div>
+<div class="card">Week 6 – Whole Number 10</div>
+<div class="card">Week 7 – Whole Numbers 1–99</div>
+<div class="card">Week 8 – Fraction (½, ¼)</div>
+<div class="card">Week 9 – Addition I</div>
+<div class="card">Week 10 – Addition II</div>
+<div class="card">Week 11 – Revision</div>
+<div class="card">Week 12 – Examination</div>
+<button class="back" onclick="openSection('p1')">⬅ Back</button>
+</section>
+
+<!-- PRIMARY ONE SECOND TERM -->
+<section id="p1_st" class="hidden">
+<h3>Primary One – Second Term</h3>
+<div class="card">Week 1 – Revision of First Term</div>
+<div class="card">Week 2 – Subtraction</div>
+<div class="card">Week 3 – Addition of Numbers</div>
+<div class="card">Week 4 – Addition of Numbers II</div>
+<div class="card">Week 5 – Subtraction (Missing Numbers)</div>
+<div class="card">Week 6 – Subtraction II</div>
+<div class="card">Week 7 – Open Sentences I</div>
+<div class="card">Week 8 – Open Sentences II</div>
+<div class="card">Week 9 – Money</div>
+<div class="card">Week 10 – Money II</div>
+<div class="card">Week 11 – Revision</div>
+<div class="card">Week 12 – Examination</div>
+<button class="back" onclick="openSection('p1')">⬅ Back</button>
+</section>
+
+<!-- PRIMARY ONE THIRD TERM -->
+<section id="p1_tt" class="hidden">
+<h3>Primary One – Third Term</h3>
+<div class="card">Week 1 – Revision & Money</div>
+<div class="card">Week 2 – Length I</div>
+<div class="card">Week 3 – Length II</div>
+<div class="card">Week 4 – Time</div>
+<div class="card">Week 5 – Weight</div>
+<div class="card">Week 6 – Capacity</div>
+<div class="card">Week 7 – Three Dimensional Shapes I</div>
+<div class="card">Week 8 – Three Dimensional Shapes II</div>
+<div class="card">Week 9 – Two Dimensional Shapes</div>
+<div class="card">Week 10 – Data Collection</div>
+<div class="card">Week 11 – Revision</div>
+<div class="card">Week 12 – Examination</div>
+<button class="back" onclick="openSection('p1')">⬅ Back</button>
+</section>
+
+<footer>
+  <p>📧 davidolugbemi374@gmail.com</p>
+  <p>📞 09152582207</p>
+  <p>© Emerging Learning</p>
+</footer>
+
+<script>
+function hideAll(){
+  document.querySelectorAll("section").forEach(s=>s.classList.add("hidden"));
+}
+function openSection(id){
+  hideAll();
+  document.getElementById(id).classList.remove("hidden");
+}
+function goHome(){
+  hideAll();
+  document.getElementById("home").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
